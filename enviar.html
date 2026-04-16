@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Compartir Evento | CONALEP</title>
+</head>
+<body bgcolor="#e6f2ed" style="font-family: Arial, sans-serif;">
+    
+    <header bgcolor="#006633" style="color: white; padding: 10px;">
+        <h2 align="center">RECOMENDAR EVENTO</h2>
+    </header>
+
+    <main style="padding: 30px;">
+        <form action="mailto:vianney@correo.com" method="post" enctype="text/plain">
+            <fieldset style="border: 2px solid #006633;">
+                <legend><strong>Datos para Compartir</strong></legend>
+                <p>
+                    <label>Tu nombre:</label><br>
+                    <input type="text" name="remitente" size="40" maxlength="30" required>
+                </p>
+                <p>
+                    <label>Correo del amigo:</label><br>
+                    <input type="email" name="destinatario" size="40" required>
+                </p>
+                <p>
+                    <label>Evento a recomendar:</label><br>
+                    <select name="evento_lista">
+                        <option value="feria">Feria de Tecnología</option>
+                        <option value="torneo">Torneo de Fútbol</option>
+                        <option value="teatro">Muestra de Teatro</option>
+                    </select>
+                </p>
+                <p>
+                    <label>Comentario adicional:</label><br>
+                    <textarea name="nota" rows="4" cols="41" maxlength="100"></textarea>
+                </p>
+                <input type="submit" value="Enviar Invitación">
+            </fieldset>
+        </form>
+    </main>
+    <p align="center"><a href="index.html">Volver a Inicio</a></p>
+</body>
+</html>

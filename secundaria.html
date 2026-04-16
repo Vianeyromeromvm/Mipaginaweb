@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Contacto | Eventos CONALEP</title>
+</head>
+<body bgcolor="#f4f4f4">
+
+    <p align="right"><a href="index.html">Volver al Inicio</a></p>
+    <h1>Contacto y Consultas</h1>
+    <hr>
+
+    <form action="mailto:vromero@conalep.edu.mx" method="post" enctype="text/plain" name="form_contacto">
+        <fieldset>
+            <legend>Envíanos tus dudas</legend>
+            <p>
+                <label for="nom">Nombre Completo:</label><br>
+                <input type="text" id="nom" name="nombre" size="40" maxlength="50" required>
+            </p>
+            <p>
+                <label for="correo">Correo Electrónico:</label><br>
+                <input type="email" id="correo" name="email" size="40" required>
+            </p>
+            <p>
+                <label>Interés principal:</label><br>
+                <select name="interes">
+                    <option value="deportes">Deportes</option>
+                    <option value="cultura">Cultura</option>
+                    <option value="acad">Académico</option>
+                </select>
+            </p>
+            <p>
+                <label for="msg">Mensaje:</label><br>
+                <textarea id="msg" name="mensaje" rows="5" cols="42"></textarea>
+            </p>
+            <p>
+                <input type="checkbox" name="terminos" checked> Acepto recibir notificaciones.
+            </p>
+            <input type="submit" value="Enviar Información">
+            <input type="reset" value="Limpiar Formulario">
+        </fieldset>
+    </form>
+
+    <br>
+
+    <section>
+        <h3>Ubicación y Multimedia</h3>
+        <table width="100%" border="0">
+            <tr>
+                <td>
+                    <embed src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg" width="200" height="50">
+                    <p><small>Escucha nuestro himno institucional</small></p>
+                </td>
+                <td align="right">
+                    <object data="https://www.wikipedia.org" width="400" height="200" name="obj_wiki">
+                        <param name="autoplay" value="false">
+                        Su navegador no soporta el objeto embebido.
+                    </object>
+                </td>
+            </tr>
+        </table>
+    </section>
+
+    <footer align="center">
+        <hr>
+        <p>Vianney Romero García | Grupo 6205 | <abbr title="Colegio Nacional de Educación Profesional Técnica">CONALEP</abbr></p>
+    </footer>
+
+</body>
+</html>
